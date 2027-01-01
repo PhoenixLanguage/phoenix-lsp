@@ -99,7 +99,7 @@ class PhoenixDocumentService : TextDocumentService {
         val items: MutableList<CompletionItem> =mutableListOf()
         val added = HashSet<String>()
 
-        for (kewyword in listOf("module", "using", "pub", "loc", "class", "true", "false", "null", "func", "init", "var", "const", "if", "else", "while", "for", "break", "continue", "do", "return", "is", "as")) {
+        for (kewyword in listOf("module", "using", "pub", "loc", "class", "true", "false", "null", "func", "init", "var", "const", "if", "else", "while", "for", "break", "continue", "do", "return", "is", "as", "this")) {
             if (added.add(kewyword)) {
                 val item = CompletionItem(kewyword)
                 item.kind = CompletionItemKind.Keyword
